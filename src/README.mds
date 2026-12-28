@@ -1,41 +1,97 @@
-doc "Awesome Name" {
+doc "Awesome Consensus Algorithms" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of awesome resources, tools, research papers, and educational content on consensus algorithms. Consensus algorithms are fundamental to distributed systems and blockchain networks, enabling nodes to agree on the state of the system.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Resources" {
+    | - **[Consensus Explained](https://www.investopedia.com/terms/c/consensus-mechanism-cryptocurrency.asp)** - An introduction to various consensus mechanisms used in cryptocurrencies.
+    | - **[Consensus Protocols by Binance Academy](https://academy.binance.com/en/articles/what-is-a-consensus-mechanism)** - A comprehensive guide to understanding different types of consensus mechanisms.
+    | - **[Consensus Algorithms Explained](https://ethereum.org/en/developers/docs/consensus-mechanisms/)** - An overview of the different consensus mechanisms used in blockchain networks.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Proof of Work (PoW)" {
+    | - **[Bitcoin (BTC)](https://bitcoin.org/)** - The first and most popular blockchain network using Proof of Work.
+    | - **[Ethereum (Pre-2.0)](https://ethereum.org/en/whitepaper/)** - Originally used PoW before transitioning to PoS with Ethereum 2.0.
+    | - **[Hashcash](http://www.hashcash.org/)** - The original PoW algorithm, used as a defense against spam and DDoS attacks.
+    | - **[Litecoin (LTC)](https://litecoin.org/)** - A cryptocurrency using a variation of PoW called Scrypt, aimed at reducing centralization.
+    | - **[Proof of Work Explained](https://www.investopedia.com/terms/p/proof-work.asp)** - A detailed explanation of the Proof of Work consensus mechanism.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Proof of Stake (PoS)" {
+    | - **[Ethereum 2.0](https://ethereum.org/en/upgrades/merge/)** - Ethereum’s transition from Proof of Work to Proof of Stake (PoS).
+    | - **[Cardano (ADA)](https://cardano.org/)** - A blockchain using the Ouroboros PoS consensus algorithm.
+    | - **[Algorand (ALGO)](https://www.algorand.com/)** - Uses Pure Proof of Stake (PPoS) to achieve consensus.
+    | - **[Tezos (XTZ)](https://tezos.com/)** - A blockchain utilizing a liquid Proof of Stake model.
+    | - **[Proof of Stake Explained](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/)** - An overview of how PoS works and its benefits over PoW.
+  }
+
+  section "Delegated Proof of Stake (DPoS)" {
+    | - **[EOSIO (EOS)](https://eos.io/)** - A blockchain using DPoS for faster and more efficient consensus.
+    | - **[Tron (TRX)](https://tron.network/)** - A blockchain that implements DPoS to handle high transaction throughput.
+    | - **[Lisk (LSK)](https://lisk.com/)** - Uses a DPoS consensus model for security and scalability.
+    | - **[Steem (STEEM)](https://steem.com/)** - A blockchain using DPoS for its social media and content creation platform.
+    | - **[Delegated Proof of Stake Explained](https://www.investopedia.com/terms/d/delegated-proof-of-stake-dpos.asp)** - A guide to understanding how DPoS works.
+  }
+
+  section "Practical Byzantine Fault Tolerance (PBFT)" {
+    | - **[Hyperledger Fabric](https://www.hyperledger.org/use/fabric)** - An enterprise blockchain framework using PBFT for consensus.
+    | - **[Tendermint](https://tendermint.com/)** - A BFT consensus algorithm used in the Cosmos Network.
+    | - **[Stellar (XLM)](https://www.stellar.org/)** - Uses a variant of PBFT called the Stellar Consensus Protocol (SCP).
+    | - **[Practical Byzantine Fault Tolerance (PBFT) Explained](https://www.usenix.org/legacy/events/osdi99/full_papers/castro/castro.pdf)** - The original research paper on PBFT by Miguel Castro and Barbara Liskov.
+  }
+
+  section "Proof of Authority (PoA)" {
+    | - **[VeChain (VET)](https://www.vechain.org/)** - Uses PoA for efficient and scalable consensus.
+    | - **[xDai Chain](https://www.xdaichain.com/)** - A blockchain using PoA for fast transactions.
+    | - **[Proof of Authority Explained](https://www.investopedia.com/terms/p/proof-authority-poa.asp)** - A guide to understanding the Proof of Authority consensus mechanism.
+  }
+
+  section "Proof of History (PoH)" {
+    | - **[Solana (SOL)](https://solana.com/)** - Uses Proof of History (PoH) in conjunction with Proof of Stake for high throughput.
+    | - **[Proof of History Explained](https://medium.com/solana-labs/proof-of-history-a-clock-for-blockchain-cf47a61a9274)** - An introduction to PoH and its role in the Solana blockchain.
+  }
+
+  section "Directed Acyclic Graph (DAG) Consensus" {
+    | - **[IOTA (MIOTA)](https://www.iota.org/)** - Uses a DAG-based consensus model called the Tangle.
+    | - **[Nano (NANO)](https://nano.org/)** - Uses a block-lattice structure with DAG consensus for instant transactions.
+    | - **[Hedera Hashgraph](https://hedera.com/)** - Uses a DAG consensus mechanism called Hashgraph for fast and secure transactions.
+    | - **[DAG Consensus Explained](https://www.investopedia.com/terms/d/directed-acyclic-graph-dag.asp)** - An overview of DAG-based consensus algorithms.
+  }
+
+  section "Hybrid Consensus Mechanisms" {
+    | - **[Decred (DCR)](https://www.decred.org/)** - Uses a hybrid consensus mechanism combining PoW and PoS.
+    | - **[Harmony (ONE)](https://harmony.one/)** - Uses a hybrid PoS and BFT consensus model for scalability.
+    | - **[Zenon (ZNN)](https://zenon.network/)** - Combines PoW and PoS in a hybrid consensus approach.
+  }
+
+  section "Educational Resources" {
+    | - **[Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook)** - A comprehensive resource on Bitcoin, including its PoW consensus mechanism.
+    | - **[Consensus Protocols by Binance Academy](https://academy.binance.com/en/articles/what-is-a-consensus-mechanism)** - Educational content on various consensus algorithms.
+    | - **[Blockchain Consensus Algorithms Explained](https://blockgeeks.com/guides/blockchain-consensus/)** - A beginner-friendly guide to understanding blockchain consensus mechanisms.
+  }
+
+  section "Research Papers" {
+    | - **[The Byzantine Generals Problem (1982)](https://lamport.azurewebsites.net/pubs/byz.pdf)** - The seminal paper by Leslie Lamport on Byzantine fault tolerance.
+    | - **[Bitcoin: A Peer-to-Peer Electronic Cash System (2008)](https://bitcoin.org/bitcoin.pdf)** - The original Bitcoin whitepaper introducing PoW.
+    | - **[Ouroboros: A Provably Secure PoS Protocol (2017)](https://eprint.iacr.org/2016/889.pdf)** - The research paper on Cardano’s PoS protocol.
+    | - **[Avalanche Consensus: Snow to Avalanche (2018)](https://ipfs.io/ipfs/QmXjLK3siuSgf7BbmyQYktvF2PBddoDchk61ZW5q8w5TqU)** - The paper describing Avalanche consensus.
+  }
+
+  section "Community and Forums" {
+    | - **[Reddit: r/ConsensusAlgorithms](https://www.reddit.com/r/ConsensusAlgorithms/)** - A subreddit for discussions about consensus algorithms.
+    | - **[Discord: Blockchain Consensus Community](https://discord.gg/consensus)** - A Discord server for developers and researchers focused on consensus algorithms.
+    | - **[Telegram: Consensus Mechanism Chat](https://t.me/ConsensusMechanisms)** - A Telegram group for discussions about different consensus mechanisms.
   }
 
   section "Contribute" {
@@ -45,17 +101,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
